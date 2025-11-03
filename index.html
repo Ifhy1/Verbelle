@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verbelle</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+<div class="content">
+<h1>Verbelle</h1>
+<p class="subtitle">Create words from the letters below</p>
+
+<div class="stats">
+<div class="stat-box">
+<div class="stat-label">Score</div>
+<div class="stat-value" id="score">0</div>
+</div>
+<div class="stat-box">
+<div class="stat-label">Words</div>
+<div class="stat-value" id="wordCount">0</div>
+</div>
+<div class="stat-box">
+<div class="stat-label">Best</div>
+<div class="stat-value" id="longest">0</div>
+</div>
+</div>
+
+<div class="current-word">
+<div class="word-display" id="currentWord">_</div>
+</div>
+
+<div class="letters-grid" id="lettersGrid"></div>
+
+<div class="buttons">
+<button class="clear-btn" onclick="clearWord()">Clear</button>
+<button class="submit-btn" onclick="submitWord()">Submit</button>
+</div>
+
+<div class="words-found">
+<h3>Words Found</h3>
+<div class="word-list" id="wordList"></div>
+</div>
+
+<button class="new-game-btn" onclick="newGame()">New Game</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
